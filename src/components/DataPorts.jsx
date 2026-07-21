@@ -12,18 +12,22 @@ export function DataPorts({ completedItems }) {
   };
 
   const handleImport = (e) => {
-    const file = e.target.files[0];
+    const file = e.target.files?.[0];
     if (!file) return;
+    const inputTarget = e.target;
     const reader = new FileReader();
-    reader.onload = (e) => {
+    reader.onload = (evt) => {
       try {
-        const data = JSON.parse(e.target.result);
-        if (Array.isArray(data)) {
-          localStorage.setItem('gate_progress', JSON.stringify(data));
-          window.location.reload();
+        const data = JSON.parse(evt.target.result);
+        if (!Array.isArray(data)) {
+          throw new Error("Invalid file format");
         }
+        localStorage.setItem('gate_progress', JSON.stringify(data));
+        window.location.reload();
       } catch (err) {
         alert("Invalid file format");
+      } finally {
+        inputTarget.value = '';
       }
     };
     reader.readAsText(file);
@@ -37,3 +41,4 @@ export function DataPorts({ completedItems }) {
     </div>
   );
 }
+
