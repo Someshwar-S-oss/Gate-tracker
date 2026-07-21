@@ -1,0 +1,17 @@
+:root {
+  --bg-dark: #1e1e1e;
+  --text-main: #f0f0f0;
+  --font-mono: 'Courier New', Courier, monospace;
+  --font-sans: 'Inter', sans-serif;
+}
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 20px;
+}
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
