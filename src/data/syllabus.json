@@ -1,0 +1,120 @@
+{
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Engineering Mathematics",
+      "color": "#3b82f6",
+      "topics": [
+        { "id": "t1-1", "title": "Discrete Mathematics" },
+        { "id": "t1-2", "title": "Linear Algebra" },
+        { "id": "t1-3", "title": "Calculus" },
+        { "id": "t1-4", "title": "Probability and Statistics" }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Digital Logic",
+      "color": "#ef4444",
+      "topics": [
+        { "id": "t2-1", "title": "Boolean Algebra & Minimization" },
+        { "id": "t2-2", "title": "Combinational & Sequential Circuits" },
+        { "id": "t2-3", "title": "Number Representation & Arithmetic" }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Computer Organization and Architecture",
+      "color": "#f97316",
+      "topics": [
+        { "id": "t3-1", "title": "Instruction Set & Addressing Modes" },
+        { "id": "t3-2", "title": "ALU Design" },
+        { "id": "t3-3", "title": "Control Unit Design (Hardwired & Microprogrammed)" },
+        { "id": "t3-4", "title": "Memory Interfacing & Hierarchy (Cache Mapping)" },
+        { "id": "t3-5", "title": "I/O Interface (Interrupt & DMA)" },
+        { "id": "t3-6", "title": "Instruction Pipelining & Hazards" }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Programming and Data Structures",
+      "color": "#10b981",
+      "topics": [
+        { "id": "t4-1", "title": "Programming in C" },
+        { "id": "t4-2", "title": "Recursion" },
+        { "id": "t4-3", "title": "Arrays, Stacks, Queues & Linked Lists" },
+        { "id": "t4-4", "title": "Trees, Binary Search Trees & Heaps" },
+        { "id": "t4-5", "title": "Graphs" }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Algorithms",
+      "color": "#8b5cf6",
+      "topics": [
+        { "id": "t5-1", "title": "Searching, Sorting & Hashing" },
+        { "id": "t5-2", "title": "Asymptotic Time & Space Complexity" },
+        { "id": "t5-3", "title": "Algorithm Design Techniques (Greedy, DP, Divide & Conquer)" },
+        { "id": "t5-4", "title": "Graph Traversals, MST & Shortest Paths" }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Theory of Computation",
+      "color": "#ec4899",
+      "topics": [
+        { "id": "t6-1", "title": "Regular Expressions & Finite Automata" },
+        { "id": "t6-2", "title": "Context-Free Grammars & Push-Down Automata" },
+        { "id": "t6-3", "title": "Regular & Context-Free Languages, Pumping Lemma" },
+        { "id": "t6-4", "title": "Turing Machines & Undecidability" }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Compiler Design",
+      "color": "#eab308",
+      "topics": [
+        { "id": "t7-1", "title": "Lexical Analysis, Parsing & Syntax-Directed Translation" },
+        { "id": "t7-2", "title": "Runtime Environments" },
+        { "id": "t7-3", "title": "Intermediate Code Generation" },
+        { "id": "t7-4", "title": "Local Optimisation & Data Flow Analyses" }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Operating System",
+      "color": "#06b6d4",
+      "topics": [
+        { "id": "t8-1", "title": "System Calls, Processes, Threads & IPC" },
+        { "id": "t8-2", "title": "Concurrency & Synchronization" },
+        { "id": "t8-3", "title": "Deadlock" },
+        { "id": "t8-4", "title": "CPU & I/O Scheduling" },
+        { "id": "t8-5", "title": "Memory Management & Virtual Memory" },
+        { "id": "t8-6", "title": "File Systems" }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Databases",
+      "color": "#a855f7",
+      "topics": [
+        { "id": "t9-1", "title": "ER-Model & Relational Model (Algebra, Tuple Calculus, SQL)" },
+        { "id": "t9-2", "title": "Integrity Constraints & Normal Forms" },
+        { "id": "t9-3", "title": "File Organization & Indexing (B/B+ Trees)" },
+        { "id": "t9-4", "title": "Transactions & Concurrency Control" }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Computer Networks",
+      "color": "#14b8a6",
+      "topics": [
+        { "id": "t10-1", "title": "Layering Principles & Switching Basics" },
+        { "id": "t10-2", "title": "Data Link Layer (Error Detection, MAC, Ethernet)" },
+        { "id": "t10-3", "title": "Routing Protocols (Distance Vector, Link State)" },
+        { "id": "t10-4", "title": "IPv4 (Fragmentation, CIDR, NAT)" },
+        { "id": "t10-5", "title": "TCP (Flow & Congestion Control, Socket API)" },
+        { "id": "t10-6", "title": "Application Layer (DNS & HTTP)" }
+      ]
+    }
+  ]
+}
