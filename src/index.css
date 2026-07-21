@@ -70,3 +70,15 @@ body {
   box-shadow: none;
 }
 
+.data-ports {
+  display: flex; gap: 10px; margin-bottom: 20px; justify-content: flex-end;
+}
+.port-btn {
+  background: #222; color: #aaa;
+  border: 2px solid #444; border-radius: 4px;
+  padding: 8px 12px; font-family: var(--font-mono);
+  font-size: 0.9rem; font-weight: bold; cursor: pointer;
+}
+.port-btn:hover { background: #333; color: #fff; }
+
+
