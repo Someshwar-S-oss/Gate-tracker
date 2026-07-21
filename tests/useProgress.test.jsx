@@ -17,6 +17,7 @@ test('toggles item and calculates stats', () => {
   expect(result.current.stats.daysLeft).toBe(162);
   expect(result.current.stats.total).toBe(46);
   expect(result.current.stats.completed).toBe(0);
+  expect(result.current.stats.velocity).toBe('2.0');
   
   act(() => {
     result.current.toggleItem('t1-1');
@@ -24,6 +25,7 @@ test('toggles item and calculates stats', () => {
   
   expect(result.current.completedItems).toContain('t1-1');
   expect(result.current.stats.completed).toBe(1);
+  expect(result.current.stats.velocity).toBe('1.9');
   
   // Toggle off
   act(() => {
@@ -32,6 +34,7 @@ test('toggles item and calculates stats', () => {
   
   expect(result.current.completedItems).not.toContain('t1-1');
   expect(result.current.stats.completed).toBe(0);
+  expect(result.current.stats.velocity).toBe('2.0');
 
   vi.useRealTimers();
 });
@@ -43,4 +46,19 @@ test('loads initial state from localStorage', () => {
   
   expect(result.current.completedItems).toEqual(['t1-1', 't2-1']);
   expect(result.current.stats.completed).toBe(2);
+});
+
+test('handles non-array JSON in localStorage gracefully', () => {
+  localStorage.setItem('gate_progress', JSON.stringify({ invalid: 'object' }));
+  
+  const { result } = renderHook(() => useProgress());
+  
+  expect(result.current.completedItems).toEqual([]);
+  expect(result.current.stats.completed).toBe(0);
+
+  act(() => {
+    result.current.toggleItem('t1-1');
+  });
+
+  expect(result.current.completedItems).toEqual(['t1-1']);
 });
